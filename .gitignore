@@ -1,0 +1,32 @@
+# Build artifacts
+src/*.obj
+src/*.lib
+src/*.exp
+src/*.pdb
+src/*.ilk
+src/Debug/
+src/Release/
+src/.vs/
+src/x64/
+src/x86/
+
+# Runtime logs
+*.log
+dsetup_hook.log
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups created by the installer
+**/dsetup.dll.original-*
+**/dsetup.dll.bak
+**/dsetup_p99.dll.bak

@@ -1,0 +1,16 @@
+# Default: normalize text line endings to LF in repo, restore to platform on checkout
+* text=auto
+
+# Force Windows line endings for .bat files (they sometimes break with LF)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# PowerShell — also CRLF on Windows
+*.ps1 text eol=crlf
+
+# Mark binaries explicitly
+*.dll binary
+*.exe binary
+*.lib binary
+*.obj binary
+*.pdb binary
